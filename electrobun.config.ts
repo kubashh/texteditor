@@ -2,8 +2,8 @@ import type { ElectrobunConfig } from "electrobun";
 
 export default {
   app: {
-    name: "hello-world",
-    identifier: "helloworld.electrobun.dev",
+    name: "texteditor",
+    identifier: "github.kubashh.texteditor",
     version: "0.0.1",
   },
   build: {
