@@ -77,8 +77,6 @@ const mainWindow = new BrowserWindow({
 
 console.log(`\n\nApp Running with args: ${JSON.stringify(process.argv.slice(2))}...`);
 
-// Types
-
 export type TextEditorBackendAPI = {
   bun: RPCSchema<{
     requests: {
@@ -113,12 +111,4 @@ export type TextEditorBackendAPI = {
     requests: {};
     messages: {};
   }>;
-};
-
-type TESettings = {
-  lastOpened: {
-    dir: string;
-    file: string;
-    files: string[];
-  };
 };
