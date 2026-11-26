@@ -3,7 +3,7 @@ import type { ElectrobunConfig } from "electrobun";
 export default {
   app: {
     name: "texteditor",
-    identifier: "github.kubashh.texteditor",
+    identifier: "com.kubashh.texteditor",
     version: "0.0.1",
   },
   build: {
